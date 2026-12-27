@@ -1,0 +1,16 @@
+# Build output (publish the DLL as a GitHub Release asset instead)
+dist/
+release/
+bin/
+obj/
+
+# IDE / user state
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+
+# Local logs and temporary archives
+*.log
+*.tmp
+*.zip
